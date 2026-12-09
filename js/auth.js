@@ -1,5 +1,5 @@
 /*Instruções: abra o site e abra o modo desenvolvedor (cmd + option + J).
-  Digite o código abaico, substitutindo usuario:senha pelo q vc quiser.
+  Digite o código abaixo, substitutindo usuario:senha pelo q vc quiser.
   (async()=>{const t='site-da-paula:usuario:senha';const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));console.log([...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''))})()
 
   adiciona a hash abaixo.
@@ -11,7 +11,9 @@
   var HASHES = [
     '23015f9cebac49f81d0be4f3dde83d74265a8d79ad458ab7731fcde99ffc5662',
     '09c570785158740a0b7535228edd2204e0e836c478cd3b856619b850ef38911c',
-    'cb91a65624664fb0905da368bcdd8d489e829a8fb0bc2e070296402ba9e7f1fc'
+    'cb91a65624664fb0905da368bcdd8d489e829a8fb0bc2e070296402ba9e7f1fc',
+    '3e1d58341d91e26b15b79ebfec011fd17830a92d6c3550e2ed5ffb1bdb0eb403'
+
     // , 'COLE_O_SEGUNDO_HASH_AQUI'
   ];
   var SALT = 'site-da-paula';
