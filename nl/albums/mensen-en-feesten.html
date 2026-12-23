@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>site da paula :: mensen en feesten</title>
+  <script src="../../js/auth.js"></script>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="../../albums/pessoas-e-festas.html">PT</a> <span class="lang-sep">/</span> <span class="lang-current">NL</span>
+  </header>
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <p class="site-title">site da paula</p>
+      <nav>
+        <ul>
+          <li><a href="../../nl/index.html">start</a></li>
+          <li class="active-nav"><a href="../../nl/fotos.html">foto's</a></li>
+          <li><a href="../../nl/receitas.html">recepten</a></li>
+          <li><a href="../../nl/artes.html">kunst</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <a class="back-link" href="../../nl/fotos.html">&lt; terug naar foto's</a>
+      <h2>mensen en feesten</h2>
+
+      <ul id="gallery" class="photo-grid">
+        <!-- as miniaturas são geradas automaticamente pelo lightbox.js -->
+      </ul>
+    </main>
+
+  </div>
+
+  <script>
+    const photos = [
+      { src: "../../images/pessoas-e-festas/6698_01 Large.jpeg", caption: "Leiden, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_02 Large.jpeg", caption: "Leiden, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_03 Large.jpeg", caption: "Leiden, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_05 Large.jpeg", caption: "Utrecht, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_06 Large.jpeg", caption: "Amsterdam, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_07 Large.jpeg", caption: "Amsterdam, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_08 Large.jpeg", caption: "Amsterdam, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_09 Large.jpeg", caption: "Amsterdam, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_10 Large.jpeg", caption: "Amsterdam, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_11 Large.jpeg", caption: "Amsterdam, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_12 Large.jpeg", caption: "Amsterdam, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_13 Large.jpeg", caption: "Amsterdam, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_14 Large.jpeg", caption: "Amsterdam, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_16 Large.jpeg", caption: "Amsterdam, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_17 Large.jpeg", caption: "Amsterdam, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_19 Large.jpeg", caption: "Amsterdam, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_20 Large.jpeg", caption: "Amsterdam, december 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_21 Large.jpeg", caption: "Amsterdam, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_22 Large.jpeg", caption: "Amsterdam, oktober 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_23 Large.jpeg", caption: "Eindhoven, november 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_24 Large.jpeg", caption: "Amsterdam, november 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_27 Large.jpeg", caption: "Amsterdam, december 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_28 Large.jpeg", caption: "Amsterdam, december 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_29 Large.jpeg", caption: "Amsterdam, december 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_30 Large.jpeg", caption: "Amsterdam, december 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_31 Large.jpeg", caption: "Amsterdam, december 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_32 Large.jpeg", caption: "Amsterdam, december 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_33 Large.jpeg", caption: "Amsterdam, december 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_34 Large.jpeg", caption: "Amsterdam, december 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_35 Large.jpeg", caption: "Amsterdam, december 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_36 Large.jpeg", caption: "Amsterdam, december 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" },
+      { src: "../../images/pessoas-e-festas/6698_38 Large.jpeg", caption: "Amsterdam, december 2026.\nOlympus Superzoom 700XB | Kodak ColorPlus 200" }
+    ];
+  </script>
+  <script src="../../js/lightbox.js"></script>
+
+</body>
+</html>
